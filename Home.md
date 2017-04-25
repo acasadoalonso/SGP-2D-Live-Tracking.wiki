@@ -4,6 +4,8 @@ Welcome to the OGN-SGP-2D-Live-Tracking wiki!
 ### Initialially was designed and written for the Final SGP 2017 in Vitacura, Santiago de Chile
 ### The data crawling part was written by Angel Casado and it is on the APRSLOG repository
 
+The other repo related is the data crawler that you can find it on: [APRSLOG](https://github.com/acasadoalonso/aprs)
+
 
 
 
